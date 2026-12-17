@@ -1,11 +1,10 @@
 # Trusted Local Services Guide
 
-A guide to trusted local services.
+Choose a service to view its separate page.
 
-- [pest control in Nottingham](https://urgentpestcontrol.uk/)
-- [blocked drains in Nottingham](https://urgentdrainagesolutions.co.uk/blocked-drains)
-- [rodent control in Waco](https://therodentcontrolwaco.com/)
-- [rodent control in Spring Hill](https://rodentcontrolspringhill.com/)
-- [snow removal in Green Bay](https://snowremovalgreenbaywi.com/)
-- [find trusted tradesmen in the UK](https://tradefinderuk.com/)
-
+- [Urgent Pest Control](urgent-pest-control.md)
+- [Urgent Drainage Solutions](urgent-drainage-solutions.md)
+- [Waco Rodent Pros](waco-rodent-pros.md)
+- [Spring Hill Rodent Pros](spring-hill-rodent-pros.md)
+- [Titletown Snow Removal](titletown-snow-removal.md)
+- [TradeFinder UK](tradefinderuk.md)
